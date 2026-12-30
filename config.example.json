@@ -1,0 +1,22 @@
+{
+  "reposDir": "/path/to/your/cloned/repos",
+  "appsDir": "/path/to/your/local/apps",
+  "venvsDir": "/path/to/your/python/venvs",
+  "aasIndexPath": "/path/to/agentic-awesome-skills/skills_index.json",
+  "extraTools": [
+    {
+      "name": "ffmpeg",
+      "description": "FFmpeg CLI for video/audio encoding, scaling, trimming & muxing.",
+      "path": "ffmpeg",
+      "caveat": ""
+    }
+  ],
+  "repoHints": {
+    "my-repo": ["Short summary of what this repo does", "extra search keywords"]
+  },
+  "knownApps": {},
+  "knownVenvs": {},
+  "caveats": {
+    "example-skill": "Optional caveat shown beside the match."
+  }
+}

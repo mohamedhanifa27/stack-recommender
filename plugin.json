@@ -1,0 +1,14 @@
+{
+  "name": "stack-recommender",
+  "displayName": "Stack Recommender (Skills, Agents, Repos & Keywords)",
+  "version": "1.0.0",
+  "description": "Offline, zero-dependency Antigravity plugin and subagent (`stack-scout`) that auto-indexes your real installed skills, subagents, MCP servers, local repos, apps, venvs, and optional AAS catalog, then recommends the best tools and trigger keywords for any project.",
+  "author": "mohamedhanifa27",
+  "homepage": "https://github.com/mohamedhanifa27/stack-recommender",
+  "repository": "https://github.com/mohamedhanifa27/stack-recommender",
+  "suggestedPrompts": [
+    "Ask stack-scout what skills, agents, repos, and keywords I should use for this project",
+    "Recommend the best tools for building a 3D Godot action game",
+    "Rebuild the stack-recommender local index after installing new repos"
+  ]
+}
